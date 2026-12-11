@@ -1,0 +1,12 @@
+# Despliegue de prueba en Render (https://render.com) — Blueprint
+services:
+  - type: web
+    name: monopoly-lan
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 22

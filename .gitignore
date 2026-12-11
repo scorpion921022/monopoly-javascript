@@ -1,0 +1,5 @@
+node_modules/
+data/saves/*.json
+data/saves/*.tmp
+monopoly-lan-offline.*
+.DS_Store

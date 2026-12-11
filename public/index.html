@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1a14">
+  <title>Monopoly LAN</title>
+  <link rel="icon" href="/assets/tokens/car-token.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="importmap">
+    { "imports": {
+        "three": "/vendor/three/build/three.module.min.js",
+        "three/addons/": "/vendor/three/addons/"
+    } }
+  </script>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div id="board2d" class="hidden"></div>
+
+  <!-- ============ LOBBY ============ -->
+  <section id="lobby" class="screen">
+    <div class="panel glass lobby-panel">
+      <h1 class="logo">MONOPOLY<span>LAN</span></h1>
+
+      <div id="lobby-home">
+        <label class="field">
+          <span>Tu nombre</span>
+          <input id="name" maxlength="16" autocomplete="nickname" placeholder="Escribe tu nombre">
+        </label>
+        <div class="field">
+          <span>Tu ficha</span>
+          <div id="token-picker" class="token-grid"></div>
+        </div>
+        <div class="row">
+          <button id="btn-create" class="btn gold">Crear sala</button>
+        </div>
+        <div class="divider"><span>o únete a una</span></div>
+        <div class="row">
+          <input id="join-code" class="code-input" maxlength="4" placeholder="CÓDIGO" autocapitalize="characters">
+          <button id="btn-join" class="btn">Unirse</button>
+        </div>
+        <ul id="room-list" class="room-list"></ul>
+      </div>
+
+      <div id="lobby-room" class="hidden">
+        <p class="muted center">Código de la sala</p>
+        <div id="room-code" class="room-code">----</div>
+        <p class="muted center small" id="room-url"></p>
+        <ul id="lobby-players" class="lobby-players"></ul>
+        <div class="field">
+          <span>Cambiar ficha</span>
+          <div id="token-picker-room" class="token-grid small"></div>
+        </div>
+        <div class="row">
+          <button id="btn-bot" class="btn">+ Añadir PC</button>
+          <button id="btn-start" class="btn gold">Empezar</button>
+        </div>
+        <p id="lobby-hint" class="muted center small"></p>
+        <button id="btn-leave-lobby" class="btn ghost small">Salir de la sala</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PARTIDA ============ -->
+  <section id="hud" class="hidden">
+    <header class="topbar">
+      <div class="chip glass">Sala <b id="hud-code">----</b></div>
+      <div class="top-actions">
+        <button id="btn-camera" class="icon-btn glass" title="Cambiar cámara" aria-label="Cambiar cámara">
+          <svg viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3v12H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+        <button id="btn-sound" class="icon-btn glass" title="Sonido" aria-label="Sonido">
+          <svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <button id="btn-log" class="icon-btn glass mobile-only" title="Registro" aria-label="Registro">
+          <svg viewBox="0 0 24 24"><path d="M5 6h14M5 12h14M5 18h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <aside id="sidebar" class="glass">
+      <div id="players" class="players"></div>
+      <h3 class="section-title">Registro</h3>
+      <ol id="log" class="log"></ol>
+    </aside>
+
+    <div id="action-bar" class="action-bar">
+      <div id="turn-label" class="turn-label glass"></div>
+      <div id="actions" class="actions"></div>
+    </div>
+  </section>
+
+  <!-- Ficha de propiedad -->
+  <div id="deed" class="modal hidden" role="dialog">
+    <div class="deed-card">
+      <div class="deed-head"><small>TÍTULO DE PROPIEDAD</small><h2></h2></div>
+      <div class="deed-body"></div>
+      <button class="btn ghost small" data-close>Cerrar</button>
+    </div>
+  </div>
+
+  <!-- Carta Suerte / Arca -->
+  <div id="card" class="modal hidden">
+    <div class="flip-card"><div class="flip-inner">
+      <div class="flip-front"><span>?</span></div>
+      <div class="flip-back"><h3></h3><p></p></div>
+    </div></div>
+  </div>
+
+  <!-- Orden de juego / fin -->
+  <div id="overlay" class="modal hidden"><div class="panel glass overlay-panel"></div></div>
+
+  <div id="floaters"></div>
+  <div id="toast" class="toast hidden"></div>
+  <div id="conn" class="conn hidden">Reconectando…</div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+{
+  "chance": [
+    {
+      "kind": "give",
+      "text": "Multa por exceso de velocidad. Paga $50",
+      "amount": 50,
+      "id": 0
+    },
+    {
+      "kind": "give",
+      "text": "Paga $150",
+      "amount": 150,
+      "id": 1
+    },
+    {
+      "kind": "get",
+      "text": "Cobra $30",
+      "amount": 30,
+      "id": 2
+    },
+    {
+      "kind": "get",
+      "text": "El banco te paga $100",
+      "amount": 100,
+      "id": 3
+    },
+    {
+      "kind": "giveall",
+      "text": "Paga $50 a cada jugador",
+      "amount": 50,
+      "id": 4
+    },
+    {
+      "kind": "move",
+      "text": "Avanza hasta la Salida.",
+      "to": 0,
+      "id": 5
+    }
+  ],
+  "chest": [
+    {
+      "kind": "give",
+      "text": "Honorarios del médico. Paga $150",
+      "amount": 150,
+      "id": 0
+    },
+    {
+      "kind": "give",
+      "text": "Paga $50 de gastos de hospital",
+      "amount": 50,
+      "id": 1
+    },
+    {
+      "kind": "give",
+      "text": "Paga $20",
+      "amount": 20,
+      "id": 2
+    },
+    {
+      "kind": "give",
+      "text": "Paga $200 de matrícula escolar",
+      "amount": 200,
+      "id": 3
+    },
+    {
+      "kind": "get",
+      "text": "Recibe $70",
+      "amount": 70,
+      "id": 4
+    },
+    {
+      "kind": "get",
+      "text": "Heredas $150",
+      "amount": 150,
+      "id": 5
+    },
+    {
+      "kind": "get",
+      "text": "Cobra $100",
+      "amount": 100,
+      "id": 6
+    },
+    {
+      "kind": "get",
+      "text": "Recibe $50",
+      "amount": 50,
+      "id": 7
+    },
+    {
+      "kind": "move",
+      "text": "Avanza hasta la Salida.",
+      "to": 0,
+      "id": 8
+    }
+  ]
+}

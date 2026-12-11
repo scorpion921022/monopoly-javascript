@@ -1,0 +1,626 @@
+[
+  {
+    "index": 0,
+    "name": "Salida",
+    "type": "go",
+    "price": 0,
+    "token": {
+      "x": 93.8,
+      "y": 93.8
+    }
+  },
+  {
+    "index": 1,
+    "name": "Old Kent Road",
+    "type": "property",
+    "price": 60,
+    "token": {
+      "x": 82.9,
+      "y": 93.8
+    },
+    "group": "brown",
+    "color": "#874b37",
+    "hitbox": {
+      "x1": 78.6,
+      "y1": 86.5,
+      "x2": 86.5,
+      "y2": 99.3
+    }
+  },
+  {
+    "index": 2,
+    "name": "Arca Comunal",
+    "type": "chest",
+    "price": 0,
+    "token": {
+      "x": 75,
+      "y": 93.8
+    }
+  },
+  {
+    "index": 3,
+    "name": "Whitechapel Road",
+    "type": "property",
+    "price": 60,
+    "token": {
+      "x": 66.7,
+      "y": 93.8
+    },
+    "group": "brown",
+    "color": "#874b37",
+    "hitbox": {
+      "x1": 62.4,
+      "y1": 86.5,
+      "x2": 70.1,
+      "y2": 99.3
+    }
+  },
+  {
+    "index": 4,
+    "name": "Impuesto sobre la renta",
+    "type": "tax",
+    "price": 200,
+    "token": {
+      "x": 58.3,
+      "y": 93.8
+    }
+  },
+  {
+    "index": 5,
+    "name": "King's Cross Station",
+    "type": "station",
+    "price": 200,
+    "token": {
+      "x": 50.3,
+      "y": 93.8
+    },
+    "group": "station",
+    "color": "#1b1b1b",
+    "hitbox": {
+      "x1": 46,
+      "y1": 86.5,
+      "x2": 53.9,
+      "y2": 99.3
+    }
+  },
+  {
+    "index": 6,
+    "name": "The Angel Islington",
+    "type": "property",
+    "price": 100,
+    "token": {
+      "x": 41.9,
+      "y": 93.8
+    },
+    "group": "lightblue",
+    "color": "#aaddf0",
+    "hitbox": {
+      "x1": 37.8,
+      "y1": 86.5,
+      "x2": 45.7,
+      "y2": 99.3
+    }
+  },
+  {
+    "index": 7,
+    "name": "Suerte",
+    "type": "chance",
+    "price": 0,
+    "token": {
+      "x": 34,
+      "y": 93.8
+    }
+  },
+  {
+    "index": 8,
+    "name": "Euston Road",
+    "type": "property",
+    "price": 100,
+    "token": {
+      "x": 25.7,
+      "y": 93.8
+    },
+    "group": "lightblue",
+    "color": "#aaddf0",
+    "hitbox": {
+      "x1": 21.5,
+      "y1": 86.5,
+      "x2": 29.4,
+      "y2": 99.3
+    }
+  },
+  {
+    "index": 9,
+    "name": "Pentonville Road",
+    "type": "property",
+    "price": 120,
+    "token": {
+      "x": 17.5,
+      "y": 93.8
+    },
+    "group": "lightblue",
+    "color": "#aaddf0",
+    "hitbox": {
+      "x1": 13.5,
+      "y1": 86.5,
+      "x2": 21.3,
+      "y2": 99.3
+    }
+  },
+  {
+    "index": 10,
+    "name": "Cárcel",
+    "type": "jail",
+    "price": 0,
+    "token": {
+      "x": 4.2,
+      "y": 95.8
+    }
+  },
+  {
+    "index": 11,
+    "name": "Pall Mall",
+    "type": "property",
+    "price": 140,
+    "token": {
+      "x": 5.6,
+      "y": 82.6
+    },
+    "group": "pink",
+    "color": "#d93a96",
+    "hitbox": {
+      "x1": 0.4,
+      "y1": 78.3,
+      "x2": 13.2,
+      "y2": 86.3
+    }
+  },
+  {
+    "index": 12,
+    "name": "Compañía eléctrica",
+    "type": "utility",
+    "price": 150,
+    "token": {
+      "x": 5.6,
+      "y": 74.4
+    },
+    "group": "utility",
+    "color": "#7f8c8d",
+    "hitbox": {
+      "x1": 0.4,
+      "y1": 70.3,
+      "x2": 13.2,
+      "y2": 78.1
+    }
+  },
+  {
+    "index": 13,
+    "name": "Whitehall",
+    "type": "property",
+    "price": 140,
+    "token": {
+      "x": 5.6,
+      "y": 66.4
+    },
+    "group": "pink",
+    "color": "#d93a96",
+    "hitbox": {
+      "x1": 0.4,
+      "y1": 62.1,
+      "x2": 13.2,
+      "y2": 70
+    }
+  },
+  {
+    "index": 14,
+    "name": "Northumberland Avenue",
+    "type": "property",
+    "price": 160,
+    "token": {
+      "x": 5.6,
+      "y": 58.3
+    },
+    "group": "pink",
+    "color": "#d93a96",
+    "hitbox": {
+      "x1": 0.4,
+      "y1": 54,
+      "x2": 13.2,
+      "y2": 61.8
+    }
+  },
+  {
+    "index": 15,
+    "name": "Marylebone Station",
+    "type": "station",
+    "price": 200,
+    "token": {
+      "x": 5.6,
+      "y": 50
+    },
+    "group": "station",
+    "color": "#1b1b1b",
+    "hitbox": {
+      "x1": 0.4,
+      "y1": 45.7,
+      "x2": 13.2,
+      "y2": 53.8
+    }
+  },
+  {
+    "index": 16,
+    "name": "Bow Street",
+    "type": "property",
+    "price": 180,
+    "token": {
+      "x": 5.6,
+      "y": 41.7
+    },
+    "group": "orange",
+    "color": "#f7941d",
+    "hitbox": {
+      "x1": 0.4,
+      "y1": 37.6,
+      "x2": 13.2,
+      "y2": 45.4
+    }
+  },
+  {
+    "index": 17,
+    "name": "Arca Comunal",
+    "type": "chest",
+    "price": 0,
+    "token": {
+      "x": 5.6,
+      "y": 33.6
+    }
+  },
+  {
+    "index": 18,
+    "name": "Marlborough Street",
+    "type": "property",
+    "price": 180,
+    "token": {
+      "x": 5.6,
+      "y": 25.6
+    },
+    "group": "orange",
+    "color": "#f7941d",
+    "hitbox": {
+      "x1": 0.4,
+      "y1": 21.4,
+      "x2": 13.2,
+      "y2": 29.2
+    }
+  },
+  {
+    "index": 19,
+    "name": "Vine Street",
+    "type": "property",
+    "price": 200,
+    "token": {
+      "x": 5.6,
+      "y": 17.4
+    },
+    "group": "orange",
+    "color": "#f7941d",
+    "hitbox": {
+      "x1": 0.4,
+      "y1": 13.2,
+      "x2": 13.2,
+      "y2": 21.1
+    }
+  },
+  {
+    "index": 20,
+    "name": "Parking gratis",
+    "type": "parking",
+    "price": 0,
+    "token": {
+      "x": 6.9,
+      "y": 6.9
+    }
+  },
+  {
+    "index": 21,
+    "name": "Strand",
+    "type": "property",
+    "price": 220,
+    "token": {
+      "x": 17.5,
+      "y": 5.6
+    },
+    "group": "red",
+    "color": "#ed1b24",
+    "hitbox": {
+      "x1": 13.5,
+      "y1": 0.3,
+      "x2": 21.3,
+      "y2": 12.9
+    }
+  },
+  {
+    "index": 22,
+    "name": "Suerte",
+    "type": "chance",
+    "price": 0,
+    "token": {
+      "x": 25.7,
+      "y": 5.6
+    }
+  },
+  {
+    "index": 23,
+    "name": "Fleet Street",
+    "type": "property",
+    "price": 220,
+    "token": {
+      "x": 34,
+      "y": 5.6
+    },
+    "group": "red",
+    "color": "#ed1b24",
+    "hitbox": {
+      "x1": 29.7,
+      "y1": 0.3,
+      "x2": 37.5,
+      "y2": 12.9
+    }
+  },
+  {
+    "index": 24,
+    "name": "Trafalgar Square",
+    "type": "property",
+    "price": 240,
+    "token": {
+      "x": 41.9,
+      "y": 5.6
+    },
+    "group": "red",
+    "color": "#ed1b24",
+    "hitbox": {
+      "x1": 37.8,
+      "y1": 0.3,
+      "x2": 45.7,
+      "y2": 12.9
+    }
+  },
+  {
+    "index": 25,
+    "name": "Frenchurch St. Station",
+    "type": "station",
+    "price": 200,
+    "token": {
+      "x": 50.3,
+      "y": 5.6
+    },
+    "group": "station",
+    "color": "#1b1b1b",
+    "hitbox": {
+      "x1": 46,
+      "y1": 0.3,
+      "x2": 53.9,
+      "y2": 12.9
+    }
+  },
+  {
+    "index": 26,
+    "name": "Leicester Square",
+    "type": "property",
+    "price": 260,
+    "token": {
+      "x": 58.3,
+      "y": 5.6
+    },
+    "group": "yellow",
+    "color": "#fef200",
+    "hitbox": {
+      "x1": 54.2,
+      "y1": 0.3,
+      "x2": 62.1,
+      "y2": 12.9
+    }
+  },
+  {
+    "index": 27,
+    "name": "Coventry Street",
+    "type": "property",
+    "price": 260,
+    "token": {
+      "x": 66.7,
+      "y": 5.6
+    },
+    "group": "yellow",
+    "color": "#fef200",
+    "hitbox": {
+      "x1": 62.4,
+      "y1": 0.3,
+      "x2": 70.1,
+      "y2": 12.9
+    }
+  },
+  {
+    "index": 28,
+    "name": "Compañía de aguas",
+    "type": "utility",
+    "price": 150,
+    "token": {
+      "x": 75,
+      "y": 5.6
+    },
+    "group": "utility",
+    "color": "#7f8c8d",
+    "hitbox": {
+      "x1": 70.4,
+      "y1": 0.3,
+      "x2": 78.3,
+      "y2": 12.9
+    }
+  },
+  {
+    "index": 29,
+    "name": "Piccadilly",
+    "type": "property",
+    "price": 280,
+    "token": {
+      "x": 82.9,
+      "y": 5.6
+    },
+    "group": "yellow",
+    "color": "#fef200",
+    "hitbox": {
+      "x1": 78.6,
+      "y1": 0.3,
+      "x2": 86.5,
+      "y2": 12.9
+    }
+  },
+  {
+    "index": 30,
+    "name": "Ve a la cárcel",
+    "type": "gotojail",
+    "price": 0,
+    "token": {
+      "x": 93.1,
+      "y": 6.3
+    }
+  },
+  {
+    "index": 31,
+    "name": "Regent Street",
+    "type": "property",
+    "price": 300,
+    "token": {
+      "x": 94.2,
+      "y": 17.4
+    },
+    "group": "green",
+    "color": "#1fb25a",
+    "hitbox": {
+      "x1": 86.8,
+      "y1": 13.2,
+      "x2": 99.4,
+      "y2": 21.1
+    }
+  },
+  {
+    "index": 32,
+    "name": "Oxford Street",
+    "type": "property",
+    "price": 300,
+    "token": {
+      "x": 94.2,
+      "y": 25.6
+    },
+    "group": "green",
+    "color": "#1fb25a",
+    "hitbox": {
+      "x1": 86.8,
+      "y1": 21.4,
+      "x2": 99.4,
+      "y2": 29.2
+    }
+  },
+  {
+    "index": 33,
+    "name": "Arca Comunal",
+    "type": "chest",
+    "price": 0,
+    "token": {
+      "x": 94.2,
+      "y": 33.6
+    }
+  },
+  {
+    "index": 34,
+    "name": "Bond Street",
+    "type": "property",
+    "price": 320,
+    "token": {
+      "x": 94.2,
+      "y": 41.7
+    },
+    "group": "green",
+    "color": "#1fb25a",
+    "hitbox": {
+      "x1": 86.8,
+      "y1": 37.6,
+      "x2": 99.4,
+      "y2": 45.4
+    }
+  },
+  {
+    "index": 35,
+    "name": "Liverpool St. Station",
+    "type": "station",
+    "price": 200,
+    "token": {
+      "x": 94.2,
+      "y": 50
+    },
+    "group": "station",
+    "color": "#1b1b1b",
+    "hitbox": {
+      "x1": 86.8,
+      "y1": 45.7,
+      "x2": 99.4,
+      "y2": 53.8
+    }
+  },
+  {
+    "index": 36,
+    "name": "Suerte",
+    "type": "chance",
+    "price": 0,
+    "token": {
+      "x": 94.2,
+      "y": 58.3
+    }
+  },
+  {
+    "index": 37,
+    "name": "Park Lane",
+    "type": "property",
+    "price": 350,
+    "token": {
+      "x": 94.2,
+      "y": 66.4
+    },
+    "group": "darkblue",
+    "color": "#0072bb",
+    "hitbox": {
+      "x1": 86.8,
+      "y1": 62.1,
+      "x2": 99.4,
+      "y2": 70
+    }
+  },
+  {
+    "index": 38,
+    "name": "Impuesto de lujo",
+    "type": "tax",
+    "price": 100,
+    "token": {
+      "x": 94.2,
+      "y": 74.4
+    }
+  },
+  {
+    "index": 39,
+    "name": "Mayfair",
+    "type": "property",
+    "price": 400,
+    "token": {
+      "x": 94.2,
+      "y": 82.6
+    },
+    "group": "darkblue",
+    "color": "#0072bb",
+    "hitbox": {
+      "x1": 86.8,
+      "y1": 78.3,
+      "x2": 99.4,
+      "y2": 86.3
+    }
+  }
+]
